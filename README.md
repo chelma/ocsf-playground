@@ -1,6 +1,6 @@
 # OCSF Normalization Playground
 
-This package contains the work-in-progress OCSF Normalization Playground app, a way for developers and security engineers to rapidly create and test transformations that convert log or data entries into an equivalent OCSF-compliant JSON blob with the help of GenAI assistance.
+This package contains the OCSF Normalization Playground app, a way for developers and security engineers to rapidly create and test transformations that convert log or data entries into an equivalent OCSF-compliant JSON blob with the help of GenAI assistance - [as presented at OpenSearch Con North America 2025](https://www.youtube.com/watch?v=lMvl4RZtNxU).  
 
 The Playground is a NextJS/React/Cloudscape frontend which provides a web interface and a Django REST API backend which performs the GenAI inference and valdiation.  The user interacts with the frontend, which reaches out to the backend as necessary.
 
